@@ -1,6 +1,7 @@
 """2단계: 기업개황(company.json) → 시장, 업종코드, 주소 + 본사 지역 태그.
 
 python -m src.s02_company_info [--show]   # --show: 첫 응답을 그대로 출력 (필드명 확인용)
+python -m src.s02_company_info --missing  # 아직 기업개황이 없는 종목만 (새로 넣은 종목)
 """
 from __future__ import annotations
 
@@ -16,6 +17,11 @@ def main():
     show = "--show" in sys.argv
     with db() as conn, conn.cursor() as cur:
         stocks = target_stocks(cur)
+        if "--missing" in sys.argv:
+            cur.execute("SELECT stock_code FROM stock WHERE stock_name IS NULL")
+            missing = {r[0] for r in cur.fetchall()}
+            stocks = [s for s in stocks if s[0] in missing]
+            print(f"기업개황 없는 종목 {len(stocks)}개")
         for i, (code, corp_code, name) in enumerate(stocks):
             j = dart_json("company", corp_code=corp_code)
             if show and i == 0:

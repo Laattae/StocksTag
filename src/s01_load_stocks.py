@@ -2,9 +2,14 @@
 
 python -m src.s01_load_stocks                       # data/pilot_stocks.txt (파일럿)
 python -m src.s01_load_stocks --index KOSPI200=data/kospi200.csv --index KOSDAQ150=data/kosdaq150.csv
+python -m src.s01_load_stocks --index ... --alert data/alert_universe.csv   # 알림 감시 종목도 종목 마스터에 넣기
 
 --index 파일은 KRX 정보데이터시스템 '지수구성종목' CSV를 그대로 쓴다 (cp949/utf-8 모두 가능).
 '종목코드' 또는 'stock_code' 열만 있으면 된다.
+
+--alert 파일은 lattae-alert 실시간 감시 종목(lattae-alert/realtime/data/universe.csv에서 종목만 뽑은 것)이다.
+지수에 없는 종목도 종목 마스터에 넣고(index_name NULL), 목록에 있는 종목만 alert_monitored = true로 매긴다.
+지수 밖 종목은 태그가 아직 없다. s02·s06은 바로 돌리고, 태그(s03~s05)는 나중에 채운다.
 """
 from __future__ import annotations
 
@@ -74,6 +79,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--index", action="append", default=[], metavar="NAME=CSV",
                     help="지수 구성종목 파일. 여러 번 지정 가능 (예: KOSPI200=data/kospi200.csv)")
+    ap.add_argument("--alert", metavar="CSV",
+                    help="lattae-alert 감시 종목 파일. 종목 마스터에 넣고 alert_monitored를 매긴다")
     args = ap.parse_args()
 
     # (입력값, 지수명) 목록
@@ -86,8 +93,14 @@ def main():
             codes = read_index_file(Path(path))
             print(f"{name}: {len(codes)}종목 ({path})")
             wanted += [(c, name) for c in codes]
-    else:
+    elif not args.alert:
         wanted = [(w, None) for w in read_pilot()]
+    alert_codes: list[str] = []
+    if args.alert:
+        alert_codes = read_index_file(Path(args.alert))
+        print(f"ALERT: {len(alert_codes)}종목 ({args.alert})")
+        indexed = {c for c, _ in wanted}
+        wanted += [(c, None) for c in alert_codes if c not in indexed]
 
     corps = load_corp_codes()
     by_name = {}
@@ -111,8 +124,10 @@ def main():
             print(f"[찾지 못함] {w}  후보: {hints}")
             missing.append(w)
             continue
-        if c["stock_code"] in found and found[c["stock_code"]][1] != index_name:
+        if c["stock_code"] in found and index_name and found[c["stock_code"]][1] not in (None, index_name):
             print(f"[두 지수에 중복] {c['corp_name']} ({c['stock_code']})")
+        if c["stock_code"] in found and not index_name:
+            continue  # 지수 쪽 정보를 지우지 않는다
         found[c["stock_code"]] = (c, index_name)
 
     with db() as conn, conn.cursor() as cur:
@@ -127,6 +142,12 @@ def main():
                        index_name = COALESCE(EXCLUDED.index_name, stock.index_name), updated_at = now()""",
                 (c["stock_code"], c["corp_code"], c["corp_name"], index_name),
             )
+        if args.alert:
+            # 감시 대상도 매번 새로 매긴다 (목록에서 빠진 종목은 false)
+            cur.execute("UPDATE stock SET alert_monitored = (stock_code = ANY(%s))", (alert_codes,))
+            cur.execute("SELECT count(*) FILTER (WHERE alert_monitored), count(*) FILTER (WHERE alert_monitored AND index_name IS NULL) FROM stock")
+            monitored, outside = cur.fetchone()
+            print(f"알림 감시 {monitored}개 (지수 밖 {outside}개)")
     print(f"적재 {len(found)}개, 실패 {len(missing)}개")
 
 

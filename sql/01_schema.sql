@@ -11,10 +11,12 @@ CREATE TABLE IF NOT EXISTS stock (
   induty_code  TEXT,                        -- 표준산업분류 코드
   address      TEXT,
   index_name   TEXT,                        -- KOSPI200 / KOSDAQ150 / NULL (s01 --index로 채움)
+  alert_monitored BOOLEAN NOT NULL DEFAULT false,  -- lattae-alert 실시간 감시 대상 (s01 --alert로 채움)
   updated_at   TIMESTAMPTZ DEFAULT now()
 );
 -- 이미 만든 DB에 컬럼 추가
 ALTER TABLE stock ADD COLUMN IF NOT EXISTS index_name TEXT;
+ALTER TABLE stock ADD COLUMN IF NOT EXISTS alert_monitored BOOLEAN NOT NULL DEFAULT false;
 
 -- 수집한 사업보고서 (어느 문서에서 태그가 나왔는지 추적)
 CREATE TABLE IF NOT EXISTS report_source (
