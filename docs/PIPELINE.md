@@ -36,7 +36,7 @@ psql "$DATABASE_URL" -f sql/01_schema.sql
 
 | 단계 | 명령 | 하는 일 | 확인할 것 |
 |---|---|---|---|
-| 1 | `python -m src.s01_load_stocks` | `data/pilot_stocks.txt`의 종목명/코드 → corpCode.xml로 corp_code 찾아 `stock` 적재 | "찾지 못함" 목록이 비었는지. 이름이 DART 정식명과 다르면 txt를 고친다. 지수 전체는 `--index KOSPI200=data/KOSPI200.csv --index KOSDAQ150=data/KOSDAQ150.csv` (KRX 정보데이터시스템 지수구성종목 CSV, 기준일을 파일명에 남길 것) |
+| 1 | `python -m src.s01_load_stocks` | `data/pilot_stocks.txt`의 종목명/코드 → corpCode.xml로 corp_code 찾아 `stock` 적재 | "찾지 못함" 목록이 비었는지. 이름이 DART 정식명과 다르면 txt를 고친다. 지수 전체는 `--index KOSPI200=data/KOSPI200.csv --index KOSDAQ150=data/KOSDAQ150.csv` (KRX 정보데이터시스템 지수구성종목 CSV, 기준일을 파일명에 남길 것). 알림 감시 종목까지 넣으려면 `--alert data/alert_universe.csv`를 더한다(아래 "종목 마스터") |
 | 2 | `python -m src.s02_company_info` | 기업개황 → 시장, 업종코드, 주소, 본사 지역 태그 | 주소 파싱 실패 경고가 없는지 |
 | 3 | `python -m src.s03_fetch_reports` | 최근 사업보고서 원문 → "사업의 내용" 섹션 텍스트를 `data/reports/`에 저장 | 섹션 길이 경고. 파일 1~2개를 직접 열어서 섹션이 제대로 잘렸는지 눈으로 확인 |
 | 4 | `python -m src.s04_extract_tags --runs 2` | LLM 태그 추출 → `data/llm/{code}.run{n}.json` | 원본 JSON 1~2개를 열어 본다 |
@@ -162,6 +162,23 @@ python -m src.s14_export_tags                  # data/export/stock_tag.csv
 4. 글자가 겹치지 않는 동의어(~~금리/이자율~~, Inductor/인덕터, ~~ESS/에너지저장장치~~, ~~LNG/액화천연가스~~) 후보 찾기 (취소선은 2026-11-27 정제에서 처리)
 5. 헷갈리는 alias 표시: 일반 단어(대상, 동서, 테스, 하이브, 고영, 태성, 후성, 풍산), 영어 단어(Solid, NC, SL), 그룹명(SK, LG, 한화, GS, LS, CJ, 두산 …)
 
+## 종목 마스터 (2026-12-18)
+
+라때 전체의 종목 목록은 이 레포의 `stock` 테이블이 원천이다(ADR 0028). 앱 종목 검색 · 피드 · 알림 감시 대상이 같은 목록을 쓴다.
+
+- 범위: KOSPI200 + KOSDAQ150(351) + lattae-alert 실시간 감시 종목 중 지수 밖 37 = **388종목**
+- `stock.alert_monitored`: 알림 감시 대상(161). `data/alert_universe.csv`는 `lattae-alert/realtime/data/universe.csv`에서 종목만 뽑은 것이다(테마 행이 여러 개인 종목은 하나로)
+- 지수 밖 37종목은 기업개황 · alias까지만 있고 **사업 태그는 아직 없다**(`business_tags = 0`). 다음 태깅 때 s03~s05를 그대로 돌리면 함께 채워진다
+- 내보내기: `python -m src.s15_export_stocks` → `data/export/stock.csv`(종목코드, 종목명, 정식명, 시장, 지수, 알림 감시, alias, 사업 태그 수)
+
+```bash
+psql "$DATABASE_URL" -f sql/01_schema.sql   # alert_monitored 컬럼
+python -m src.s01_load_stocks --index KOSPI200=data/KOSPI200.csv --index KOSDAQ150=data/KOSDAQ150.csv --alert data/alert_universe.csv
+python -m src.s02_company_info --missing    # 새로 들어온 종목만 DART 기업개황
+python -m src.s06_build_aliases
+python -m src.s15_export_stocks
+```
+
 ## 다른 PC에서 쓰기 (공유)
 
 저장소에 들어 있는 것: 코드, 스키마, 입력 사전(`data/*.csv`), 사업보고서 섹션(`data/reports/*.txt`), LLM 결과(`data/llm/`). 원문 전체 캐시(`data/reports/full/`)와 `.env`는 올리지 않는다.
@@ -176,13 +193,13 @@ docker exec -i stocktag-pg pg_restore -U stocktag -d stocktag --no-owner < stock
 
 # B. 저장소 파일로 다시 쌓기 (LLM 호출 없음. DART 키만 필요)
 psql "$DATABASE_URL" -f sql/01_schema.sql
-python -m src.s01_load_stocks --index KOSPI200=data/KOSPI200.csv --index KOSDAQ150=data/KOSDAQ150.csv
+python -m src.s01_load_stocks --index KOSPI200=data/KOSPI200.csv --index KOSDAQ150=data/KOSDAQ150.csv --alert data/alert_universe.csv
 python -m src.s02_company_info
 python -m src.s03_fetch_reports      # 섹션 파일이 있으면 다시 받지 않고 DB만 채운다
 python -m src.s05_load_tags && python -m src.s06_build_aliases
 ```
 
-DB 없이 태그만 볼 때는 `data/export/stock_tag.csv` (s14가 만든 최종 종목-태그, 근거·idf 포함).
+DB 없이 태그만 볼 때는 `data/export/stock_tag.csv` (s14가 만든 최종 종목-태그, 근거·idf 포함). 종목 목록은 `data/export/stock.csv` (s15, 아래 "종목 마스터").
 
 덤프 만들기: `docker exec stocktag-pg pg_dump -U stocktag -d stocktag --no-owner -Fc > stocktag.dump` → 새 Release에 첨부 (`gh release create <태그> stocktag.dump`). 최신 덤프: [v0.3-tags](https://github.com/Laattae/StocksTag/releases/tag/v0.3-tags) (태그 정제 반영, 2026-11-27). 정제 전: [v0.2-tags](https://github.com/Laattae/StocksTag/releases/tag/v0.2-tags)
 

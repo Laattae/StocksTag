@@ -1,0 +1,389 @@
+﻿stock_code,stock_name,name,market,index_name,alert_monitored,aliases,business_tags
+000080,하이트진로,하이트진로,KOSPI,KOSPI200,False,하이트진로|HITE JINRO,18
+000100,유한양행,유한양행,KOSPI,KOSPI200,True,유한양행|YUHAN|YUHAN CORPORATION,27
+000120,CJ대한통운,CJ대한통운,KOSPI,KOSPI200,False,CJ대한통운|CJ Logistics|CJ Logistics Corporation,15
+000150,두산,두산,KOSPI,KOSPI200,False,"두산|DOOSAN|DOOSAN CO.,LTD",46
+000210,DL,DL,KOSPI,KOSPI200,False,"DL|DL Holdings|DL Holdings CO.,LTD",46
+000240,한국앤컴퍼니,한국앤컴퍼니,KOSPI,KOSPI200,False,"한국앤컴퍼니|HANKOOK & COMPANY|HANKOOK & COMPANY CO., LTD.",8
+000250,삼천당제약,삼천당제약,KOSDAQ,KOSDAQ150,False,삼천당제약|SAM CHUN DANG PHARM|SAM CHUN DANG PHARM CO. LTD,30
+000270,기아,기아,KOSPI,KOSPI200,True,기아|KIA|KIA CORPORATION,24
+000660,SK하이닉스,SK하이닉스,KOSPI,KOSPI200,True,하닉|하이닉스|SK하이닉스|SK hynix|SK hynix Inc.,15
+000670,영풍,영풍,KOSPI,KOSPI200,True,영풍|YOUNGPOONG|YOUNGPOONG CORPORATION,37
+000720,현대건설,현대건설,KOSPI,KOSPI200,True,"현대건설|HYUNDAI ENGINEERING & CONSTRUCTION|HYUNDAI ENGINEERING & CONSTRUCTION CO.,LTD",27
+000810,삼성화재해상보험,삼성화재해상보험,KOSPI,KOSPI200,True,"삼성화재해상보험|SAMSUNG FIRE & MARINE INSURANCE|SAMSUNG FIRE & MARINE INSURANCE CO.,LTD",16
+000880,한화,한화,KOSPI,KOSPI200,False,한화|HANWHA|HANWHA CORP,90
+000990,DB하이텍,DB하이텍,KOSPI,KOSPI200,True,"DB하이텍|DB HiTek|DB HiTek Co.,LTD",21
+0009K0,에임드바이오,에임드바이오,KOSDAQ,KOSDAQ150,False,에임드바이오|Aimed Bio|Aimed Bio Inc.,13
+001040,CJ,CJ,KOSPI,KOSPI200,False,CJ|CJ Corp.,54
+001430,세아베스틸지주,세아베스틸지주,KOSPI,KOSPI200,True,세아베스틸지주|SeAH Besteel Holdings|SeAH Besteel Holdings Corporation,31
+001440,대한전선,대한전선,KOSPI,KOSPI200,True,"대한전선|Taihan Cable & Solution|Taihan Cable & Solution Co., Ltd.",21
+001450,현대해상,현대해상,KOSPI,KOSPI200,False,"현대해상|HYUNDAIMARINE&FIREINSURANCECO.,LTD|HYUNDAIMARINE&FIREINSURANCECO.,LTD.",13
+001680,대상,대상,KOSPI,KOSPI200,False,대상|DAESANG|DAESANG CORPORATION,26
+001800,오리온홀딩스,오리온홀딩스,KOSPI,KOSPI200,False,오리온홀딩스|ORION Holdings|ORION Holdings Corp.,18
+002030,아세아,아세아,KOSPI,KOSPI200,False,"아세아|ASIA HOLDINGS|ASIA HOLDINGS CO.,LTD",22
+002350,넥센타이어,넥센타이어,KOSPI,,True,넥센타이어|NEXEN TIRE|NEXEN TIRE CORPORATION,0
+002380,케이씨씨,케이씨씨,KOSPI,KOSPI200,False,케이씨씨|KCC|KCC Corporation,31
+002790,아모레퍼시픽홀딩스,아모레퍼시픽홀딩스,KOSPI,KOSPI200,False,아모레퍼시픽홀딩스|AMOREPACIFIC Holdings|AMOREPACIFIC Holdings Corp.,8
+002840,미원상사,미원상사,KOSPI,KOSPI200,False,"미원상사|MIWON COMMERCIAL|MIWON COMMERCIAL CO.,LTD",11
+002990,금호건설,금호건설,KOSPI,,True,"금호건설|KUMHO Engineering & Construction|KUMHO Engineering & Construction Co., Ltd.",0
+003030,세아제강지주,세아제강지주,KOSPI,KOSPI200,False,세아제강지주|SeAH Steel Holdings|SeAH Steel Holdings Corporation,15
+003090,대웅,대웅,KOSPI,KOSPI200,False,"대웅|DAEWOONG|DAEWOONG CO.,LTD",31
+003230,삼양식품,삼양식품,KOSPI,KOSPI200,False,삼양식품|Samyang Foods|Samyang Foods Inc.,24
+003240,태광산업,태광산업,KOSPI,KOSPI200,False,"태광산업|TAEKWANG INDUSTRIAL|TAEKWANG INDUSTRIAL CO.,LTD",15
+003380,하림지주,하림지주,KOSDAQ,KOSDAQ150,False,"하림지주|Harim Holdings|Harim Holdings Co., Ltd.",57
+003490,대한항공,대한항공,KOSPI,KOSPI200,True,"대한항공|KOREAN AIR LINES|KOREAN AIR LINES CO.,LTD",25
+003550,LG,LG,KOSPI,KOSPI200,False,LG|LG Corp.,47
+003670,포스코퓨처엠,포스코퓨처엠,KOSPI,KOSPI200,True,"포스코퓨처엠|POSCO FUTURE M|POSCO FUTURE M CO., LTD.",21
+004000,롯데정밀화학,롯데정밀화학,KOSPI,KOSPI200,True,"롯데정밀화학|LOTTE Fine Chemical|LOTTE Fine Chemical Co., Ltd.",18
+004020,현대제철,현대제철,KOSPI,KOSPI200,True,현대제철|HYUNDAI STEEL COMPANY,23
+004170,신세계,신세계,KOSPI,KOSPI200,False,신세계|SHINSEGAE|SHINSEGAE Inc.,28
+004370,농심,농심,KOSPI,KOSPI200,False,"농심|NONGSHIM|NONGSHIM CO.,LTD",11
+004960,한신공영,한신공영,KOSPI,,True,"한신공영|HANSHIN CONSTRUCTION|HANSHIN CONSTRUCTION CO.,LTD",0
+004990,롯데지주,롯데지주,KOSPI,KOSPI200,False,롯데지주|Lotte|Lotte Corporation,64
+005070,코스모신소재,코스모신소재,KOSPI,,True,"코스모신소재|COSMO ADVANCED MATERIALS & TECHNOLOGY|COSMO ADVANCED MATERIALS & TECHNOLOGY CO., LTD",0
+005290,동진쎄미켐,동진쎄미켐,KOSDAQ,KOSDAQ150,False,"동진쎄미켐|DONGJIN SEMICHEM|DONGJIN SEMICHEM CO., LTD.",21
+005300,롯데칠성음료,롯데칠성음료,KOSPI,KOSPI200,False,"롯데칠성음료|LOTTE CHILSUNG BEVERAGE|LOTTE CHILSUNG BEVERAGE CO.,LTD",20
+005380,현대자동차,현대자동차,KOSPI,KOSPI200,True,현대차|현대자동차|HYUNDAI MOTOR CO,30
+005420,코스모화학,코스모화학,KOSPI,KOSPI200,False,"코스모화학|COSMOCHEMICALCO.,LTD",26
+005490,POSCO홀딩스,POSCO홀딩스,KOSPI,KOSPI200,True,POSCO홀딩스|POSCO Holdings|POSCO Holdings Inc.,50
+005830,DB손해보험,DB손해보험,KOSPI,KOSPI200,True,"DB손해보험|DB INSURANCE|DB INSURANCE CO.,LTD",12
+005850,에스엘,에스엘,KOSPI,KOSPI200,True,에스엘|SL|SL CORPORATION,12
+005930,삼성전자,삼성전자,KOSPI,KOSPI200,False,"삼전|삼성전자|SAMSUNG ELECTRONICS CO,.LTD",31
+005940,NH투자증권,NH투자증권,KOSPI,KOSPI200,True,"NH투자증권|NH INVESTMENT & SECURITIES|NH INVESTMENT & SECURITIES CO.,LTD.",21
+005960,동부건설,동부건설,KOSPI,,True,동부건설|Dongbu|Dongbu Corporation,0
+006040,동원산업,동원산업,KOSPI,KOSPI200,False,"동원산업|DONGWON INDUSTRIES|DONGWON INDUSTRIES CO.,LTD",41
+006260,LS,LS,KOSPI,KOSPI200,False,LS|LS Corp.,49
+006280,녹십자,녹십자,KOSPI,KOSPI200,True,녹십자|GC Biopharma|GC Biopharma Corp.,48
+006360,GS건설,GS건설,KOSPI,,True,GS건설|GS Engineering & Construction|GS Engineering & Construction Corp,0
+006400,삼성SDI,삼성SDI,KOSPI,KOSPI200,True,"SAMSUNG SDI|SAMSUNG SDI CO.,LTD|삼성SDI",29
+006650,대한유화,대한유화,KOSPI,KOSPI200,True,"대한유화|KOREA PETRO CHEMICAL IND|KOREA PETRO CHEMICAL IND CO.,LTD",18
+006730,서부T&D,서부T&D,KOSDAQ,KOSDAQ150,False,"Seobu T&D|Seobu T&D Co.,Ltd|서부T&D",21
+006800,미래에셋증권,미래에셋증권,KOSPI,KOSPI200,True,"미래에셋증권|MIRAE ASSET SECURITIES|MIRAE ASSET SECURITIES CO.,LTD.",20
+007070,GS리테일,GS리테일,KOSPI,KOSPI200,False,"GS리테일|GS Retail|GS Retail Co.,Ltd",18
+007310,오뚜기,오뚜기,KOSPI,KOSPI200,False,오뚜기|OTOKI|OTOKI CORPORATION,23
+007340,DN오토모티브,DN오토모티브,KOSPI,KOSPI200,False,DN오토모티브|DN AUTOMOTIVE|DN AUTOMOTIVE CORPORATION,15
+007390,네이처셀,네이처셀,KOSDAQ,KOSDAQ150,False,"네이처셀|NATURECELL|NATURECELL CO.,LTD.",26
+007660,이수페타시스,이수페타시스,KOSPI,KOSPI200,False,"이수페타시스|ISUPETASYS|ISUPETASYS CO.,LTD",14
+008730,율촌화학,율촌화학,KOSPI,KOSPI200,False,"율촌화학|YOULCHON CHEMICAL|YOULCHON CHEMICAL CO.,LTD",17
+008770,호텔신라,호텔신라,KOSPI,KOSPI200,False,"호텔신라|HOTEL SHILLA|HOTEL SHILLA CO.,LTD",15
+008930,한미사이언스,한미사이언스,KOSPI,KOSPI200,False,"한미사이언스|Hanmi Science|Hanmi Science Co.,Ltd",9
+009150,삼성전기,삼성전기,KOSPI,KOSPI200,False,"삼성전기|SAMSUNG ELECTRO-MECHANICS|SAMSUNG ELECTRO-MECHANICS CO.,LTD",20
+009240,한샘,한샘,KOSPI,KOSPI200,False,"한샘|HANSSEM|HANSSEM CO.,LTD.",9
+009410,태영건설,태영건설,KOSPI,,True,태영건설|TAEYOUNG ENGINEERING & CONSTRUCTION,0
+009420,한올바이오파마,한올바이오파마,KOSPI,KOSPI200,False,"한올바이오파마|HANALL BIOPHARMA|HANALL BIOPHARMA CO.,LTD",28
+009520,포스코엠텍,포스코엠텍,KOSDAQ,KOSDAQ150,False,"포스코엠텍|POSCO M-TECH|POSCO M-TECH CO.,LTD.",18
+009540,HD한국조선해양,HD한국조선해양,KOSPI,KOSPI200,True,"HD한국조선해양|HD KOREA SHIPBUILDING & OFFSHORE ENGINEERING|HD KOREA SHIPBUILDING & OFFSHORE ENGINEERING CO., LTD.",27
+009830,한화솔루션,한화솔루션,KOSPI,KOSPI200,False,한화솔루션|HANWHA SOLUTIONS|HANWHA SOLUTIONS CORPORATION,26
+009970,영원무역홀딩스,영원무역홀딩스,KOSPI,KOSPI200,False,"영원무역홀딩스|Youngone Holdings|Youngone Holdings Co., Ltd",10
+010060,OCI홀딩스,OCI홀딩스,KOSPI,KOSPI200,True,OCI홀딩스|OCI Holdings Company Ltd|OCI Holdings Company Ltd.,38
+010120,엘에스일렉트릭,엘에스일렉트릭,KOSPI,KOSPI200,True,"엘에스일렉트릭|LS ELECTRIC|LS ELECTRIC CO., LTD",28
+010130,고려아연,고려아연,KOSPI,KOSPI200,True,고려아연|KOREA ZINC|KOREA ZINC INC,42
+010140,삼성중공업,삼성중공업,KOSPI,KOSPI200,True,"삼성중공업|SAMSUNG HEAVY INDUSTRIES|SAMSUNG HEAVY INDUSTRIES CO.,LTD",19
+010690,화신,화신,KOSPI,,True,"화신|HWASHIN|HWASHIN CO.,LTD",0
+010820,퍼스텍,퍼스텍,KOSPI,,True,"퍼스텍|FIRSTEC|FIRSTEC CO.,LTD.",0
+010950,S-Oil,S-Oil,KOSPI,KOSPI200,True,S-Oil|S-Oil Corporation,24
+011070,LG이노텍,LG이노텍,KOSPI,KOSPI200,False,"LG이노텍|LG INNOTEK|LG INNOTEK CO., LTD.",23
+011170,롯데케미칼,롯데케미칼,KOSPI,KOSPI200,True,롯데케미칼|LOTTE CHEMICAL|LOTTE CHEMICAL CORPORATION,35
+011200,HMM,HMM,KOSPI,KOSPI200,False,"HMM|HMM CO.,LTD",13
+011210,현대위아,현대위아,KOSPI,KOSPI200,True,현대위아|HYUNDAI WIA,16
+011780,금호석유화학,금호석유화학,KOSPI,KOSPI200,True,"금호석유화학|KUMHO PETRO CHEMICAL|KUMHO PETRO CHEMICAL CO.,LTD",36
+011790,SKC,SKC,KOSPI,KOSPI200,False,SKC|SKC LTD,27
+012330,현대모비스,현대모비스,KOSPI,KOSPI200,True,"현대모비스|HYUNDAI MOBIS|HYUNDAI MOBIS CO.,LTD",28
+012450,한화에어로스페이스,한화에어로스페이스,KOSPI,KOSPI200,True,"한화에어로스페이스|HANWHA AEROSPACE|HANWHA AEROSPACE CO., LTD.",35
+0126Z0,삼성에피스홀딩스,삼성에피스홀딩스,KOSPI,KOSPI200,False,"삼성에피스홀딩스|SAMSUNG EPIS HOLDINGS|SAMSUNG EPIS HOLDINGS Co., Ltd.",12
+012750,에스원,에스원,KOSPI,KOSPI200,False,에스원|S-1|S-1 CORPORATION,11
+013580,계룡건설산업,계룡건설산업,KOSPI,,True,"계룡건설산업|KYE-RYONG CONSTRUCTION INDUSTRIAL|KYE-RYONG CONSTRUCTION INDUSTRIAL CO.,LTD",0
+013810,스페코,스페코,KOSDAQ,,True,스페코|Speco,0
+014530,극동유화,극동유화,KOSPI,,True,"극동유화|KUKDONG OIL & CHEMICALS|KUKDONG OIL & CHEMICALS CO.,LTD",0
+014620,성광벤드,성광벤드,KOSDAQ,KOSDAQ150,False,"성광벤드|SUNG KWANG BEND|SUNG KWANG BEND CO., LTD.",18
+014680,한솔케미칼,한솔케미칼,KOSPI,KOSPI200,False,"한솔케미칼|Hansol Chemical|Hansol Chemical Co., Ltd",26
+014820,동원시스템즈,동원시스템즈,KOSPI,KOSPI200,False,동원시스템즈|Dongwon Systems|Dongwon Systems Corporation,21
+015750,성우하이텍,성우하이텍,KOSDAQ,KOSDAQ150,False,"성우하이텍|SUNGWOO HITECH|SUNGWOO HITECH CO., LTD",25
+015760,한국전력공사,한국전력공사,KOSPI,KOSPI200,False,한국전력공사|KOREA ELECTRIC POWER|KOREA ELECTRIC POWER CORPORATION,42
+016360,삼성증권,삼성증권,KOSPI,KOSPI200,True,"삼성증권|SAMSUNG SECURITIES|SAMSUNG SECURITIES CO.,LTD",18
+016380,KG스틸,KG스틸,KOSPI,,True,"KG스틸|KG DONGBUSTEEL|KG DONGBUSTEEL CO., LTD.",0
+017670,SK텔레콤,SK텔레콤,KOSPI,KOSPI200,False,"SK텔레콤|SK TELECOM|SK TELECOM CO.,LTD",9
+017800,현대엘리베이터,현대엘리베이터,KOSPI,KOSPI200,False,"현대엘리베이터|HYUNDAI ELEVATOR|HYUNDAI ELEVATOR CO.,LTD",25
+017960,한국카본,한국카본,KOSPI,KOSPI200,True,"한국카본|HANKUK CARBON|HANKUK CARBON CO.,LTD",25
+018260,삼성에스디에스,삼성에스디에스,KOSPI,KOSPI200,False,"삼성에스디에스|SAMSUNG SDS|SAMSUNG SDS CO., LTD.",12
+018290,브이티,브이티,KOSDAQ,KOSDAQ150,True,"브이티|VT|VT Co., Ltd.",10
+018880,한온시스템,한온시스템,KOSPI,KOSPI200,True,한온시스템|Hanon Systems,25
+020560,아시아나항공,아시아나항공,KOSPI,,True,아시아나항공|Asiana Airlines|Asiana Airlines Inc.,0
+021240,코웨이,코웨이,KOSPI,KOSPI200,False,"코웨이|COWAY|COWAY Co., Ltd.",18
+0220W0,한화머시너리앤서비스홀딩스,한화머시너리앤서비스홀딩스,KOSPI,KOSPI200,False,"한화머시너리앤서비스홀딩스|Hanwha Machinery & Service Holdings|Hanwha Machinery & Service Holdings Co., Ltd",0
+022100,포스코DX,포스코DX,KOSPI,KOSPI200,False,포스코DX|POSCO DX COMPANY LTD|POSCO DX COMPANY LTD.,20
+023530,롯데쇼핑,롯데쇼핑,KOSPI,KOSPI200,False,"롯데쇼핑|LOTTE SHOPPING|LOTTE SHOPPING CO.,LTD.",19
+024110,기업은행,기업은행,KOSPI,KOSPI200,True,기업은행|INDUSTRIAL BANK OF KOREA,20
+025320,시노펙스,시노펙스,KOSDAQ,KOSDAQ150,False,시노펙스|Synopex|Synopex Inc.,18
+025900,동화기업,동화기업,KOSDAQ,KOSDAQ150,False,"동화기업|DONGWHA ENTERPRISE|DONGWHA ENTERPRISE CO.,LTD.",16
+025980,아난티,아난티,KOSDAQ,KOSDAQ150,False,아난티|Ananti|Ananti Inc.,7
+026960,동서,동서,KOSPI,KOSPI200,False,동서|DONG SUH COMPANIES|DONG SUH COMPANIES INC.,14
+028050,삼성E&A,삼성E&A,KOSPI,KOSPI200,True,"삼성E&A|SAMSUNG E&A|SAMSUNG E&A CO.,LTD",11
+028260,삼성물산,삼성물산,KOSPI,KOSPI200,False,삼성물산|SAMSUNG C&T|SAMSUNG C&T CORPORATION,34
+028300,HLB,HLB,KOSDAQ,KOSDAQ150,True,"HLB|HLB Co.,LTD.",33
+028670,팬오션,팬오션,KOSPI,KOSPI200,False,"팬오션|Pan Ocean|Pan Ocean Co., Ltd.",22
+029780,삼성카드,삼성카드,KOSPI,KOSPI200,False,"삼성카드|SAMSUNG CARD|SAMSUNG CARD CO.,LTD",17
+030000,제일기획,제일기획,KOSPI,KOSPI200,False,제일기획|Cheil Worldwide|Cheil Worldwide Inc,4
+030200,케이티,케이티,KOSPI,KOSPI200,False,케이티|KT|KT CORPORATION,30
+030520,한컴,한컴,KOSDAQ,KOSDAQ150,False,한컴|HANCOM|HANCOM INC.,14
+030530,원익홀딩스,원익홀딩스,KOSDAQ,KOSDAQ150,False,"원익홀딩스|WONIK HOLDINGS|WONIK HOLDINGS CO.,LTD.",55
+031980,피에스케이홀딩스,피에스케이홀딩스,KOSDAQ,KOSDAQ150,True,피에스케이홀딩스|PSK HOLDINGS|PSK HOLDINGS INC.,10
+032190,다우데이타,다우데이타,KOSDAQ,KOSDAQ150,False,다우데이타|DAOU DATA|DAOU DATA CORP.,42
+032350,롯데관광개발,롯데관광개발,KOSPI,,True,"롯데관광개발|LOTTE TOUR DEVELOPMENT|LOTTE TOUR DEVELOPMENT CO.,LTD",0
+032500,케이엠더블유,케이엠더블유,KOSDAQ,KOSDAQ150,False,케이엠더블유|KMW|KMW CO. LTD.,18
+032640,LG유플러스,LG유플러스,KOSPI,KOSPI200,False,LG유플러스|LG Uplus|LG Uplus Corp,30
+032820,우리기술,우리기술,KOSDAQ,KOSDAQ150,True,"우리기술|Woori Technology, Incorporation|Woori Technology, orporation",22
+032830,삼성생명,삼성생명,KOSPI,KOSPI200,True,"삼성생명|Samsung Life Insurance|Samsung Life Insurance co., Ltd",24
+033100,제룡전기,제룡전기,KOSDAQ,KOSDAQ150,True,"제룡전기|CHERYONG ELECTRIC|CHERYONG ELECTRIC CO.,LTD.",12
+033500,동성화인텍,동성화인텍,KOSDAQ,KOSDAQ150,True,"동성화인텍|DONGSUNG FINETEC|DONGSUNG FINETEC CO., Ltd",23
+033780,케이티앤지,케이티앤지,KOSPI,KOSPI200,False,케이티앤지|KT&G|KT&G Corporation,18
+034020,두산에너빌리티,두산에너빌리티,KOSPI,KOSPI200,True,"두산에너빌리티|DOOSAN ENERBILITY|DOOSAN ENERBILITY CO., LTD.",32
+034120,SBS,SBS,KOSPI,,True,SBS|SEOUL BROADCASTING SYSTEM,0
+034220,LG디스플레이,LG디스플레이,KOSPI,KOSPI200,False,"LG디스플레이|LG Display|LG Display Co., Ltd.",18
+034230,파라다이스,파라다이스,KOSPI,KOSPI200,True,"파라다이스|PARADISE|PARADISE.Co.,Ltd.",8
+034730,SK,SK,KOSPI,KOSPI200,False,SK|SK Inc.,161
+035250,강원랜드,강원랜드,KOSPI,KOSPI200,False,"강원랜드|Kangwon Land|Kangwon Land, Inc.",9
+035420,NAVER,NAVER,KOSPI,KOSPI200,True,NAVER|NAVER Corporation,21
+035720,카카오,카카오,KOSPI,KOSPI200,True,카카오|Kakao|Kakao Corp.,23
+035760,CJ ENM,CJ ENM,KOSDAQ,KOSDAQ150,True,"CJ ENM|CJ ENM CO., Ltd.",25
+035900,JYP Ent.,JYP Ent.,KOSDAQ,KOSDAQ150,True,JYP Ent|JYP Ent.|JYP Entertainment|JYP Entertainment Corporation,14
+036420,콘텐트리중앙,콘텐트리중앙,KOSPI,,True,콘텐트리중앙|ContentreeJoongAng|ContentreeJoongAng corp.,0
+036460,한국가스공사,한국가스공사,KOSPI,KOSPI200,False,한국가스공사|KoreaGasCorporation,20
+036540,SFA반도체,SFA반도체,KOSDAQ,KOSDAQ150,False,"SFA반도체|SFA Semicon|SFA Semicon Co., Ltd",17
+036570,NC,NC,KOSPI,KOSPI200,True,NC|NC Corporation,9
+036620,감성코퍼레이션,감성코퍼레이션,KOSDAQ,KOSDAQ150,False,"감성코퍼레이션|GAMSUNG|GAMSUNG Corporation Co., Ltd.",10
+036810,에프에스티,에프에스티,KOSDAQ,KOSDAQ150,False,에프에스티|FINE SEMITECH|FINE SEMITECH Corp.,14
+036830,솔브레인홀딩스,솔브레인홀딩스,KOSDAQ,KOSDAQ150,False,"솔브레인홀딩스|Soulbrain Holdings|Soulbrain Holdings Co., Ltd.",22
+036930,주성엔지니어링,주성엔지니어링,KOSDAQ,KOSDAQ150,True,"주성엔지니어링|JUSUNG ENGINEERING|JUSUNG ENGINEERING Co.,Ltd.",13
+038500,삼표시멘트,삼표시멘트,KOSDAQ,KOSDAQ150,False,"삼표시멘트|SAMPYO Cement|SAMPYO Cement Co., Ltd.",10
+039030,이오테크닉스,이오테크닉스,KOSDAQ,KOSDAQ150,True,"이오테크닉스|EO Technics|EO Technics CO.,LTD",17
+039130,하나투어,하나투어,KOSPI,,True,하나투어|HANATOUR SERVICE|HANATOUR SERVICE INC.,0
+039200,오스코텍,오스코텍,KOSDAQ,KOSDAQ150,False,오스코텍|OSCOTECInc|OSCOTECInc.,33
+039490,키움증권,키움증권,KOSPI,KOSPI200,True,"키움증권|KIWOOM Securities|KIWOOM Securities Co.,Ltd.",31
+041190,우리기술투자,우리기술투자,KOSDAQ,KOSDAQ150,False,"우리기술투자|Woori Technology Investment|Woori Technology Investment Co., Ltd",9
+041510,에스엠,에스엠,KOSDAQ,KOSDAQ150,True,"에스엠|SM ENTERTAINMENT|SM ENTERTAINMENT CO., Ltd.",11
+042000,카페24,카페24,KOSDAQ,KOSDAQ150,False,카페24|Cafe24|Cafe24 Corp.,14
+042660,한화오션,한화오션,KOSPI,KOSPI200,True,"한화오션|Hanwha Ocean|Hanwha Ocean Co., Ltd.",26
+042700,한미반도체,한미반도체,KOSPI,KOSPI200,True,"한미반도체|HANMI Semiconductor|HANMI Semiconductor CO., LTD.",16
+043260,성호전자,성호전자,KOSDAQ,KOSDAQ150,False,성호전자|SUNGHO ELECTRONICS|SUNGHO ELECTRONICS CORP.,16
+047040,대우건설,대우건설,KOSPI,KOSPI200,True,"대우건설|DAEWOO ENGINEERING & CONSTRUCTION|DAEWOO ENGINEERING & CONSTRUCTION CO.,LTD",21
+047050,포스코인터내셔널,포스코인터내셔널,KOSPI,KOSPI200,False,포스코인터내셔널|POSCO INTERNATIONAL,28
+047810,한국항공우주,한국항공우주,KOSPI,KOSPI200,True,"한국항공우주|KOREA AEROSPACE INDUSTRIES, LTD|KOREA AEROSPACE INDUSTRIES, LTD.",40
+048410,현대바이오,현대바이오,KOSDAQ,KOSDAQ150,False,"현대바이오|HYUNDAI BIOSCIENCE|HYUNDAI BIOSCIENCE CO., LTD.",21
+050890,쏠리드,쏠리드,KOSDAQ,KOSDAQ150,False,"쏠리드|Solid|Solid, Inc.",16
+051600,한전KPS,한전KPS,KOSPI,KOSPI200,True,"KEPCO Plant Service & Engineering|KEPCO Plant Service & Engineering Co., Ltd|한전KPS",15
+051900,LG생활건강,LG생활건강,KOSPI,KOSPI200,True,"LG생활건강|LG H&H|LG H&H Co., Ltd.",16
+051910,LG화학,LG화학,KOSPI,KOSPI200,False,LG화학|LG CHEM LTD,34
+052400,코나아이,코나아이,KOSDAQ,KOSDAQ150,False,"코나아이|KONA I|KONA I CO., LTD.",11
+052690,한전기술,한전기술,KOSPI,KOSPI200,True,"한전기술|KEPCO Engineering & Construction Company|KEPCO Engineering & Construction Company, Inc",14
+053800,안랩,안랩,KOSDAQ,KOSDAQ150,False,"안랩|AHNLAB|AHNLAB,INC.",13
+055550,신한지주,신한지주,KOSPI,KOSPI200,True,"신한지주|SHINHAN FINANCIAL GROUP|SHINHAN FINANCIAL GROUP CO.,LTD",58
+056080,유진로봇,유진로봇,KOSDAQ,KOSDAQ150,False,"유진로봇|Yujin Robot|Yujin Robot Co., Ltd.",22
+056190,SFA,SFA,KOSDAQ,KOSDAQ150,False,SFA|SFA Engineering|SFA Engineering Corporation,19
+058470,리노공업,리노공업,KOSDAQ,KOSDAQ150,True,리노공업|LEENO Industrial|LEENO Industrial Inc,10
+058610,에스피지,에스피지,KOSDAQ,KOSDAQ150,False,"에스피지|SPG|SPG CO., LTD",18
+060250,NHN KCP,NHN KCP,KOSDAQ,KOSDAQ150,False,NHN KCP|NHN KCP Corp.,16
+060280,큐렉소,큐렉소,KOSDAQ,KOSDAQ150,False,"큐렉소|CUREXO|CUREXO, INC.",17
+060370,LS마린솔루션,LS마린솔루션,KOSDAQ,KOSDAQ150,False,"LS마린솔루션|LS Marine Solution|LS Marine Solution Co., Ltd.",13
+062040,산일전기,산일전기,KOSPI,KOSPI200,False,"산일전기|SANIL ELECTRIC|SANIL ELECTRIC CO., LTD",30
+064350,현대로템,현대로템,KOSPI,KOSPI200,True,현대로템|Hyundai-Rotem Co|Hyundai-Rotem Co.,18
+064400,LG씨엔에스,LG씨엔에스,KOSPI,KOSPI200,False,"LG씨엔에스|LG CNS|LG CNS Co., Ltd.",17
+064760,티씨케이,티씨케이,KOSDAQ,KOSDAQ150,False,"티씨케이|TOKAI CARBON KOREA|TOKAI CARBON KOREA CO., LTD",10
+065350,신성델타테크,신성델타테크,KOSDAQ,KOSDAQ150,False,"신성델타테크|SHINSUNG DELTA TECH|SHINSUNG DELTA TECH CO., LTD",19
+065450,빅텍,빅텍,KOSDAQ,,True,"빅텍|VICTEK|VICTEK. Co., Ltd.",0
+066570,LG전자,LG전자,KOSPI,KOSPI200,False,LG전자|LG ELECTRONICS|LG ELECTRONICS INC.,31
+066970,엘앤에프,엘앤에프,KOSPI,KOSPI200,True,"엘앤에프|L&F|L&F CO.,LTD",16
+067160,SOOP,SOOP,KOSDAQ,KOSDAQ150,False,"SOOP|SOOP CO., LTD.",10
+067310,하나마이크론,하나마이크론,KOSDAQ,KOSDAQ150,True,하나마이크론|HanaMicronInc|HanaMicronInc.,13
+068270,셀트리온,셀트리온,KOSPI,KOSPI200,True,"셀트리온|Celltrion|Celltrion, Inc.",25
+068760,셀트리온제약,셀트리온제약,KOSDAQ,KOSDAQ150,False,셀트리온제약|Celltrion Pharm|Celltrion Pharm Inc.,10
+069080,웹젠,웹젠,KOSDAQ,KOSDAQ150,False,웹젠|Webzen|Webzen Inc.,8
+069260,티케이지휴켐스,티케이지휴켐스,KOSPI,KOSPI200,False,"티케이지휴켐스|TKG Huchems|TKG Huchems Co.,Ltd.",23
+069620,대웅제약,대웅제약,KOSPI,KOSPI200,True,대웅제약|DAEWOONG PHARMA,31
+069960,현대백화점,현대백화점,KOSPI,KOSPI200,False,"현대백화점|HYUNDAI DEPARTMENT STORE|HYUNDAI DEPARTMENT STORE CO.,LTD",18
+071050,한국금융지주,한국금융지주,KOSPI,KOSPI200,False,"한국금융지주|Korea Investment Holdings|Korea Investment Holdings Co., Ltd",41
+071320,지역난방공사,지역난방공사,KOSPI,KOSPI200,False,지역난방공사|KOREA DISTRICT HEATING|KOREA DISTRICT HEATING CORPORATION,9
+071970,HD현대마린엔진,HD현대마린엔진,KOSPI,KOSPI200,False,"HD현대마린엔진|HD-Hyundai Marine Engine|HD-Hyundai Marine Engine Co., Ltd.",16
+073240,금호타이어,금호타이어,KOSPI,KOSPI200,False,"금호타이어|KUMHO TIRE CO|KUMHO TIRE CO., INC.",14
+074600,원익QnC,원익QnC,KOSDAQ,KOSDAQ150,False,원익QnC|WONIK QnC|WONIK QnC CORPORATION,15
+075580,세진중공업,세진중공업,KOSPI,,True,"세진중공업|SEJIN HEAVY INDUSTRIES|SEJIN HEAVY INDUSTRIES CO., LTD.",0
+078340,컴투스,컴투스,KOSDAQ,KOSDAQ150,True,컴투스|Com2us|Com2us Corporation,4
+078600,대주전자재료,대주전자재료,KOSDAQ,KOSDAQ150,True,"대주전자재료|DaejooElectronicMaterialsCo.,Ltd|DaejooElectronicMaterialsCo.,Ltd.",14
+078930,GS,GS,KOSPI,KOSPI200,False,GS|GS Holdings,69
+079550,LIG디펜스앤에어로스페이스,LIG디펜스앤에어로스페이스,KOSPI,KOSPI200,True,"LIG디펜스앤에어로스페이스|LIG Defense&Aerospace|LIG Defense&Aerospace Co., Ltd.",15
+080160,모두투어,모두투어,KOSDAQ,,True,모두투어|MODETOURNETWORKINC|MODETOURNETWORKINC.,0
+080220,제주반도체,제주반도체,KOSDAQ,KOSDAQ150,False,제주반도체|Jeju Semiconductor|Jeju Semiconductor Corp.,18
+081660,미스토홀딩스,미스토홀딩스,KOSPI,KOSPI200,False,미스토홀딩스|Misto Holdings|Misto Holdings Corporation,15
+082270,젬백스,젬백스,KOSDAQ,KOSDAQ150,False,"젬백스|GemVax & KAEL|GemVax & KAEL Co.,Ltd.",19
+082740,한화엔진,한화엔진,KOSPI,KOSPI200,False,"한화엔진|Hanwha Engine|Hanwha Engine Co., Ltd.",19
+082920,비츠로셀,비츠로셀,KOSDAQ,KOSDAQ150,False,"비츠로셀|VITZROCELL|VITZROCELL Co.,Ltd.",32
+083650,비에이치아이,비에이치아이,KOSDAQ,KOSDAQ150,True,"비에이치아이|BHI|BHI Co., LTD.",16
+084010,대한제강,대한제강,KOSPI,,True,"대한제강|DAEHAN STEEL|DAEHAN STEEL CO.,LTD",0
+084370,유진테크,유진테크,KOSDAQ,KOSDAQ150,False,"유진테크|EugeneTechnologyCo.,Ltd|EugeneTechnologyCo.,Ltd.",11
+085660,차바이오텍,차바이오텍,KOSDAQ,KOSDAQ150,False,"차바이오텍|Chabiotech|Chabiotech Co.,Ltd.",41
+086280,현대글로비스,현대글로비스,KOSPI,KOSPI200,False,"현대글로비스|HYUNDAI GLOVIS|HYUNDAI GLOVIS Co., LTD.",31
+086520,에코프로,에코프로,KOSDAQ,KOSDAQ150,True,"에코프로|ECOPRO|ECOPRO CO.,LTD",23
+086790,하나금융지주,하나금융지주,KOSPI,KOSPI200,True,하나금융지주|Hana Financial Group|Hana Financial Group Inc.,44
+087010,펩트론,펩트론,KOSDAQ,KOSDAQ150,False,"펩트론|Peptron|Peptron, Inc.",29
+088350,한화생명,한화생명,KOSPI,KOSPI200,True,"한화생명|HANWHA LIFE INSURANCE|HANWHA LIFE INSURANCE CO., LTD.",19
+089030,테크윙,테크윙,KOSDAQ,KOSDAQ150,True,"테크윙|Techwing|Techwing, Inc.",22
+089590,제주항공,제주항공,KOSPI,,True,"제주항공|JEJUAIR|JEJUAIR, CO., LTD.",0
+089970,브이엠,브이엠,KOSDAQ,KOSDAQ150,False,브이엠|VM|VM Inc.,15
+090360,로보스타,로보스타,KOSDAQ,KOSDAQ150,False,"로보스타|Robostar|Robostar Co.,Ltd.",24
+090430,아모레퍼시픽,아모레퍼시픽,KOSPI,KOSPI200,True,아모레퍼시픽|AMOREPACIFIC|AMOREPACIFIC CORP.,10
+090710,휴림로봇,휴림로봇,KOSDAQ,KOSDAQ150,False,"휴림로봇|Hyulim ROBOT|Hyulim ROBOT Co.,Ltd.",18
+091810,트리니티항공,트리니티항공,KOSPI,,True,"트리니티항공|Trinity Airways|Trinity Airways Co., Ltd.",0
+093370,후성,후성,KOSPI,KOSPI200,False,"후성|FOOSUNG|FOOSUNG CO.,LTD",15
+095340,ISC,ISC,KOSDAQ,KOSDAQ150,True,"ISC|ISC Co., LTD.",18
+095610,테스,테스,KOSDAQ,KOSDAQ150,False,"테스|TESCO.,LTD|TESCO.,LTD.",10
+095660,네오위즈,네오위즈,KOSDAQ,KOSDAQ150,False,네오위즈|NEOWIZ,9
+096530,씨젠,씨젠,KOSDAQ,KOSDAQ150,False,"씨젠|SEEGENE|SEEGENE, INC.",21
+096770,SK이노베이션,SK이노베이션,KOSPI,KOSPI200,True,"SK이노베이션|SK Innovation|SK Innovation Co., Ltd.",44
+097950,CJ제일제당,CJ제일제당,KOSPI,KOSPI200,False,CJ제일제당|CJ CHEILJEDANG|CJ CHEILJEDANG CORP.,17
+098460,고영,고영,KOSDAQ,KOSDAQ150,False,고영|KohYoungTechnologyInc|KohYoungTechnologyInc.,13
+099320,쎄트렉아이,쎄트렉아이,KOSDAQ,KOSDAQ150,False,"쎄트렉아이|SatrecInitiativeCo.,Ltd|SatrecInitiativeCo.,Ltd.",19
+100790,미래에셋벤처투자,미래에셋벤처투자,KOSDAQ,KOSDAQ150,False,"미래에셋벤처투자|Mirae Asset Venture Investment|Mirae Asset Venture Investment Co.,Ltd.",7
+101490,에스앤에스텍,에스앤에스텍,KOSDAQ,KOSDAQ150,False,에스앤에스텍|S&S TECH|S&S TECH CORPORATION,12
+101730,위메이드맥스,위메이드맥스,KOSDAQ,KOSDAQ150,False,"위메이드맥스|Wemade Max|Wemade Max Co., Ltd.",11
+103140,풍산,풍산,KOSPI,KOSPI200,True,풍산|POONGSAN|POONGSAN CORPORATION,36
+103590,일진전기,일진전기,KOSPI,,True,"일진전기|ILJIN ELECTRIC|ILJIN ELECTRIC CO.,LTD",0
+104620,노랑풍선,노랑풍선,KOSDAQ,,True,"노랑풍선|Yellow Balloon Tour|Yellow Balloon Tour Co., Ltd.",0
+105560,KB금융,KB금융,KOSPI,KOSPI200,True,KB금융|KB Financial Group|KB Financial Group Inc.,54
+108490,로보티즈,로보티즈,KOSDAQ,KOSDAQ150,False,로보티즈|ROBOTIS,15
+111770,영원무역,영원무역,KOSPI,KOSPI200,False,영원무역|Youngone|Youngone Corporation,16
+112040,위메이드,위메이드,KOSDAQ,KOSDAQ150,True,"위메이드|Wemade|Wemade Co., Ltd.",23
+112610,씨에스윈드,씨에스윈드,KOSPI,KOSPI200,False,씨에스윈드|CS Wind|CS Wind Corporation,17
+114090,GKL,GKL,KOSPI,,True,"GKL|Grand Korea Leisure|Grand Korea Leisure Co.,Ltd",0
+120110,코오롱인더,코오롱인더,KOSPI,KOSPI200,True,"코오롱인더|KOLON INDUSTRIES|KOLON INDUSTRIES, INC.",41
+121600,나노신소재,나노신소재,KOSDAQ,KOSDAQ150,True,"나노신소재|Advanced Nano Products|Advanced Nano Products Co., Ltd.",16
+122870,와이지엔터테인먼트,와이지엔터테인먼트,KOSDAQ,KOSDAQ150,True,와이지엔터테인먼트|YG Entertainment|YG Entertainment Inc.,9
+124500,아이티센글로벌,아이티센글로벌,KOSDAQ,KOSDAQ150,False,"아이티센글로벌|ITCENGLOBAL|ITCENGLOBAL CO.,LTD.",26
+125490,한라캐스트,한라캐스트,KOSDAQ,KOSDAQ150,False,"한라캐스트|HALLACAST|HALLACAST Co.,Ltd",17
+128940,한미약품,한미약품,KOSPI,KOSPI200,True,"한미약품|Hanmi Pharm|Hanmi Pharm. Co., Ltd.",20
+131290,티에스이,티에스이,KOSDAQ,KOSDAQ150,False,"티에스이|TSE|TSE CO.,Ltd",28
+131970,두산테스나,두산테스나,KOSDAQ,KOSDAQ150,False,두산테스나|DOOSAN TESNA|DOOSAN TESNA Inc.,18
+137310,에스디바이오센서,에스디바이오센서,KOSPI,KOSPI200,False,에스디바이오센서|SD BIOSENSOR|SD BIOSENSOR  INC.,21
+137400,피엔티,피엔티,KOSDAQ,KOSDAQ150,False,"피엔티|PEOPLE & TECHNOLOGY|PEOPLE & TECHNOLOGY, INC.",15
+138040,메리츠금융지주,메리츠금융지주,KOSPI,KOSPI200,False,메리츠금융지주|MERITZ FINANCIAL GROUP|MERITZ FINANCIAL GROUP INC.,27
+138930,BNK금융지주,BNK금융지주,KOSPI,KOSPI200,False,BNK금융지주|BNK Financial Group|BNK Financial Group Inc.,31
+139130,iM금융지주,iM금융지주,KOSPI,KOSPI200,False,"iM금융지주|iM Financial Group|iM Financial Group Co., Ltd.",26
+139480,이마트,이마트,KOSPI,KOSPI200,False,이마트|E-MART|E-MART Inc.,32
+140860,파크시스템스,파크시스템스,KOSDAQ,KOSDAQ150,False,파크시스템스|Park Systems|Park Systems Corp.,17
+141080,리가켐바이오,리가켐바이오,KOSDAQ,KOSDAQ150,True,리가켐바이오|LigaChem Biosciences|LigaChem Biosciences Inc.,17
+145020,휴젤,휴젤,KOSDAQ,KOSDAQ150,False,"휴젤|Hugel|Hugel, Inc.",14
+161390,한국타이어앤테크놀로지,한국타이어앤테크놀로지,KOSPI,KOSPI200,True,"한국타이어앤테크놀로지|HANKOOK TIRE & TECHNOLOGY|HANKOOK TIRE & TECHNOLOGY CO.,LTD",26
+161580,필옵틱스,필옵틱스,KOSDAQ,KOSDAQ150,False,"필옵틱스|PHILOPTICS|PHILOPTICS CO., LTD.",24
+161890,한국콜마,한국콜마,KOSPI,KOSPI200,True,"한국콜마|KOLMAR KOREA|KOLMAR KOREA CO.,LTD",34
+166090,하나머티리얼즈,하나머티리얼즈,KOSDAQ,KOSDAQ150,False,하나머티리얼즈|Hana Materials|Hana Materials Inc.,17
+171090,선익시스템,선익시스템,KOSDAQ,KOSDAQ150,False,"선익시스템|SUNIC SYSTEM|SUNIC SYSTEM Co., Ltd.",12
+175330,JB금융지주,JB금융지주,KOSPI,KOSPI200,False,"JB금융지주|JB FINANCIAL GROUP|JB FINANCIAL GROUP CO.,LTD",39
+178320,서진시스템,서진시스템,KOSDAQ,KOSDAQ150,False,"서진시스템|SEOJIN SYSTEM|SEOJIN SYSTEM CO.,LTD",13
+180640,한진칼,한진칼,KOSPI,KOSPI200,False,한진칼|HANJINKAL,26
+181710,NHN,NHN,KOSPI,,True,NHN|NHN Corporation,0
+183300,코미코,코미코,KOSDAQ,KOSDAQ150,False,코미코|KoMiCo Ltd|KoMiCo Ltd.,19
+185750,종근당,종근당,KOSPI,KOSPI200,True,종근당|Chong Kun Dang Pharmaceutical|Chong Kun Dang Pharmaceutical Corp.,21
+189300,인텔리안테크,인텔리안테크,KOSDAQ,KOSDAQ150,False,인텔리안테크|INTELLIAN TECHNOLOGIES|INTELLIAN TECHNOLOGIES Inc.,20
+192080,더블유게임즈,더블유게임즈,KOSPI,KOSPI200,False,"더블유게임즈|DoubleUGames|DoubleUGames Co., Ltd.",7
+192820,코스맥스,코스맥스,KOSPI,KOSPI200,True,"코스맥스|COSMAX|COSMAX, INC.",12
+194480,데브시스터즈,데브시스터즈,KOSDAQ,KOSDAQ150,False,데브시스터즈|Devsisters|Devsisters corporation,9
+195940,HK이노엔,HK이노엔,KOSDAQ,KOSDAQ150,False,HK이노엔|HK inno.N|HK inno.N Corporation,18
+196170,알테오젠,알테오젠,KOSDAQ,KOSDAQ150,True,알테오젠|Alteogen|Alteogen Inc.,19
+200880,서연이화,서연이화,KOSPI,,True,"서연이화|SEOYON E-HWA|SEOYON E-HWA CO.,LTD.",0
+204270,제이앤티씨,제이앤티씨,KOSDAQ,KOSDAQ150,False,"제이앤티씨|JNTC|JNTC CO.,LTD.",19
+204320,HL만도,HL만도,KOSPI,KOSPI200,True,"HL만도|HL Mando|HL Mando CO.,LTD",25
+207940,삼성바이오로직스,삼성바이오로직스,KOSPI,KOSPI200,True,"삼성바이오로직스|SAMSUNG BIOLOGICS|SAMSUNG BIOLOGICS CO.,LTD.",16
+211050,인카금융서비스,인카금융서비스,KOSDAQ,KOSDAQ150,False,"인카금융서비스|AR FINANCIAL SERVICE|INCAR FINANCIAL SERVICE Co.,Ltd.",8
+213420,덕산네오룩스,덕산네오룩스,KOSDAQ,KOSDAQ150,False,"덕산네오룩스|DUK SAN NEOLUX|DUK SAN NEOLUX CO.,LTD",22
+214150,클래시스,클래시스,KOSDAQ,KOSDAQ150,False,클래시스|CLASSYS|CLASSYS Inc.,18
+214370,케어젠,케어젠,KOSDAQ,KOSDAQ150,False,"케어젠|CAREGEN|CAREGEN CO.,LTD.",9
+214420,토니모리,토니모리,KOSPI,,True,"토니모리|TONYMOLY|TONYMOLY CO., LTD.",0
+214430,아이쓰리시스템,아이쓰리시스템,KOSDAQ,KOSDAQ150,False,아이쓰리시스템|i3system|i3system Inc.,17
+214450,파마리서치,파마리서치,KOSDAQ,KOSDAQ150,False,"파마리서치|PharmaResearch|PharmaResearch Co., Ltd.",14
+215200,메가스터디교육,메가스터디교육,KOSDAQ,KOSDAQ150,False,메가스터디교육|MegaStudyEdu|MegaStudyEdu Co. Ltd,29
+218410,RFHIC,RFHIC,KOSDAQ,KOSDAQ150,False,RFHIC|RFHIC CORPORATION,9
+222080,SFA넥셀,SFA넥셀,KOSDAQ,KOSDAQ150,False,"SFA넥셀|SFA NEXEL|SFA NEXEL Co., Ltd.",17
+222800,심텍,심텍,KOSDAQ,KOSDAQ150,False,"심텍|SIMMTECH|SIMMTECH Co., Ltd.",23
+225570,넥슨게임즈,넥슨게임즈,KOSDAQ,KOSDAQ150,False,"넥슨게임즈|NEXON Games|NEXON Games Co., Ltd.",6
+226950,올릭스,올릭스,KOSDAQ,KOSDAQ150,False,"올릭스|OliX Pharmaceuticals|OliX Pharmaceuticals, Inc.",32
+232140,와이씨,와이씨,KOSDAQ,KOSDAQ150,False,와이씨|YC|YC Corporation,12
+237690,에스티팜,에스티팜,KOSDAQ,KOSDAQ150,True,"에스티팜|ST PHARM|ST PHARM CO., LTD.",33
+237880,클리오,클리오,KOSDAQ,,True,"클리오|CLIO Cosmetics|CLIO Cosmetics Co., Ltd",0
+240810,원익IPS,원익IPS,KOSDAQ,KOSDAQ150,True,"원익IPS|WONIK IPS|WONIK IPS CO., LTD.",10
+241560,두산밥캣,두산밥캣,KOSPI,KOSPI200,False,두산밥캣|Doosan Bobcat|Doosan Bobcat Inc.,18
+241710,코스메카코리아,코스메카코리아,KOSDAQ,KOSDAQ150,True,"코스메카코리아|COSMECCA KOREA|COSMECCA KOREA CO., LTD.",7
+247540,에코프로비엠,에코프로비엠,KOSDAQ,KOSDAQ150,True,"에코프로비엠|ECOPRO BM|ECOPRO BM CO.,LTD.",15
+251270,넷마블,넷마블,KOSPI,KOSPI200,True,넷마블|Netmarble|Netmarble Corporation,17
+251970,펌텍코리아,펌텍코리아,KOSDAQ,KOSDAQ150,False,"펌텍코리아|PUM-TECH KOREA|PUM-TECH KOREA CO., LTD.",16
+253450,스튜디오드래곤,스튜디오드래곤,KOSDAQ,KOSDAQ150,True,스튜디오드래곤|Studio Dragon|Studio Dragon Corporation,13
+253590,네오셈,네오셈,KOSDAQ,KOSDAQ150,False,네오셈|Neosem|Neosem Inc.,15
+257720,실리콘투,실리콘투,KOSDAQ,KOSDAQ150,True,"실리콘투|SILICON 2|SILICON 2 Co.,Ltd.",14
+259960,크래프톤,크래프톤,KOSPI,KOSPI200,True,"크래프톤|KRAFTON|KRAFTON, Inc.",11
+263750,펄어비스,펄어비스,KOSDAQ,KOSDAQ150,True,펄어비스|PearlAbyss|PearlAbyss Corp.,16
+267250,HD현대,HD현대,KOSPI,KOSPI200,False,"HD현대|HD HYUNDAI|HD HYUNDAI CO.,LTD.",72
+267260,HD현대일렉트릭,HD현대일렉트릭,KOSPI,KOSPI200,True,"HD현대일렉트릭|HD HYUNDAI ELECTRIC|HD HYUNDAI ELECTRIC CO.,LTD",22
+267270,HD건설기계,HD건설기계,KOSPI,KOSPI200,False,"HD건설기계|HD Construction Equipment|HD Construction Equipment Co.,Ltd.",30
+268280,미원에스씨,미원에스씨,KOSPI,KOSPI200,False,"미원에스씨|Miwon Specialty Chemical|Miwon Specialty Chemical Co., Ltd.",13
+271560,오리온,오리온,KOSPI,KOSPI200,False,오리온|ORION|ORION CORP.,20
+272210,한화시스템,한화시스템,KOSPI,KOSPI200,True,"한화시스템|HANWHA SYSTEMS|HANWHA SYSTEMS Co., Ltd.",28
+272290,이녹스첨단소재,이녹스첨단소재,KOSDAQ,KOSDAQ150,False,"이녹스첨단소재|INNOX Advanced Materials|INNOX Advanced Materials Co., Ltd.",12
+272450,진에어,진에어,KOSPI,,True,"진에어|JIN AIR CO,.LTD|JIN AIR CO,.LTD.",0
+277810,레인보우로보틱스,레인보우로보틱스,KOSDAQ,KOSDAQ150,False,레인보우로보틱스|Rainbow Robotics,18
+278280,천보,천보,KOSDAQ,KOSDAQ150,True,"천보|Chunbo|Chunbo Co., Ltd.",12
+278470,에이피알,에이피알,KOSPI,KOSPI200,True,"에이피알|APR|APR Co., Ltd.",10
+280360,롯데웰푸드,롯데웰푸드,KOSPI,KOSPI200,False,"롯데웰푸드|LOTTE WELLFOOD|LOTTE WELLFOOD CO.,LTD",18
+281740,레이크머티리얼즈,레이크머티리얼즈,KOSDAQ,KOSDAQ150,False,"레이크머티리얼즈|Lake Materials|Lake Materials Co., Ltd.",23
+282330,BGF리테일,BGF리테일,KOSPI,KOSPI200,False,"BGF리테일|BGF retail|BGF retail CO., LTD.",11
+285130,SK케미칼,SK케미칼,KOSPI,KOSPI200,True,"SK케미칼|SK Chemicals|SK Chemicals Co., Ltd.",32
+290650,엘앤씨바이오,엘앤씨바이오,KOSDAQ,KOSDAQ150,False,"엘앤씨바이오|L&C BIO|L&C BIO Co., Ltd",15
+293490,카카오게임즈,카카오게임즈,KOSDAQ,KOSDAQ150,True,카카오게임즈|Kakao Games|Kakao Games Corp.,9
+294870,IPARK현대산업개발,IPARK현대산업개발,KOSPI,,True,IPARK현대산업개발|IPARK HYUNDAI DEVELOPMENT COMPANY,0
+295310,에이치브이엠,에이치브이엠,KOSDAQ,KOSDAQ150,False,"에이치브이엠|HVM|HVM CO.,LTD.",16
+298020,효성티앤씨,효성티앤씨,KOSPI,KOSPI200,False,효성티앤씨|Hyosung TNC|Hyosung TNC Corporation,21
+298040,효성중공업,효성중공업,KOSPI,KOSPI200,True,효성중공업|Hyosung Heavy Industries|Hyosung Heavy Industries Corporation,19
+298050,HS효성첨단소재,HS효성첨단소재,KOSPI,KOSPI200,False,HS효성첨단소재|HS HYOSUNG ADVANCED MATERIALS,25
+298380,에이비엘바이오,에이비엘바이오,KOSDAQ,KOSDAQ150,False,에이비엘바이오|ABL Bio|ABL Bio Inc.,24
+298690,에어부산,에어부산,KOSPI,,True,"에어부산|Air Busan|Air Busan Co., Ltd",0
+300720,한일시멘트,한일시멘트,KOSPI,KOSPI200,False,"한일시멘트|HANILCEMENTCO.,LTD|HANILCEMENTCO.,LTD.",13
+302440,SK바이오사이언스,SK바이오사이언스,KOSPI,KOSPI200,False,"SK바이오사이언스|SK Bioscience|SK Bioscience Co.,Ltd",28
+307950,현대오토에버,현대오토에버,KOSPI,KOSPI200,False,현대오토에버|HYUNDAI AUTOEVER|HYUNDAI AUTOEVER CORPORATION.,13
+310210,보로노이,보로노이,KOSDAQ,KOSDAQ150,False,"보로노이|Voronoi|Voronoi, Inc.",12
+316140,우리금융지주,우리금융지주,KOSPI,KOSPI200,True,우리금융지주|Woori Financial Group|Woori Financial Group Inc.,46
+319400,현대무벡스,현대무벡스,KOSDAQ,KOSDAQ150,False,"현대무벡스|HYUNDAI MOVEX|HYUNDAI MOVEX Co., Ltd.",12
+319660,피에스케이,피에스케이,KOSDAQ,KOSDAQ150,False,피에스케이|PSK|PSK INC.,11
+323280,태성,태성,KOSDAQ,KOSDAQ150,False,"태성|TAESUNG|TAESUNG CO.,LTD.",12
+323410,카카오뱅크,카카오뱅크,KOSPI,KOSPI200,True,카카오뱅크|KakaoBank|KakaoBank Corp.,14
+326030,에스케이바이오팜,에스케이바이오팜,KOSPI,KOSPI200,True,"에스케이바이오팜|SK biopharmaceuticals|SK biopharmaceuticals Co., Ltd.",14
+328130,루닛,루닛,KOSDAQ,KOSDAQ150,False,루닛|Lunit|Lunit Inc.,9
+329180,HD현대중공업,HD현대중공업,KOSPI,KOSPI200,True,"HD현대중공업|HD HYUNDAI HEAVY INDUSTRIES|HD HYUNDAI HEAVY INDUSTRIES CO.,LTD.",31
+347850,디앤디파마텍,디앤디파마텍,KOSDAQ,KOSDAQ150,False,디앤디파마텍|D&D Pharmatech|D&D Pharmatech Inc.,28
+348210,넥스틴,넥스틴,KOSDAQ,KOSDAQ150,False,넥스틴|NEXTIN|NEXTIN Inc.,24
+348370,엔켐,엔켐,KOSDAQ,KOSDAQ150,True,"엔켐|Enchem|Enchem Co., Ltd.",14
+352480,씨앤씨인터내셔널,씨앤씨인터내셔널,KOSDAQ,KOSDAQ150,True,"씨앤씨인터내셔널|C&C International|C&C International Co.,Ltd.",8
+352820,하이브,하이브,KOSPI,KOSPI200,True,"하이브|HYBE|HYBE Co., Ltd.",12
+357780,솔브레인,솔브레인,KOSDAQ,KOSDAQ150,False,"솔브레인|Soulbrain|Soulbrain Co., Ltd.",21
+358570,지아이이노베이션,지아이이노베이션,KOSDAQ,KOSDAQ150,False,지아이이노베이션|GI Innovation|GI Innovation Inc.,17
+361610,SK아이이테크놀로지,SK아이이테크놀로지,KOSPI,KOSPI200,True,"SK아이이테크놀로지|SK ie technology|SK ie technology Co., Ltd.",15
+373220,LG에너지솔루션,LG에너지솔루션,KOSPI,KOSPI200,True,"LG에너지솔루션|LG ENERGY SOLUTION, LTD|LG ENERGY SOLUTION, LTD.",20
+375500,DL이앤씨,DL이앤씨,KOSPI,KOSPI200,True,"DL이앤씨|DL E&C|DL E&C CO.,LTD.",18
+376300,디어유,디어유,KOSDAQ,KOSDAQ150,True,"디어유|DEAR U|DEAR U Co.,Ltd.",13
+377300,카카오페이,카카오페이,KOSPI,KOSPI200,False,카카오페이|kakaopay|kakaopay Corp.,23
+383220,F&F,F&F,KOSPI,KOSPI200,False,"F&F|F&F CO.,Ltd",7
+388720,유일로보틱스,유일로보틱스,KOSDAQ,KOSDAQ150,False,"유일로보틱스|Yuilrobotics|Yuilrobotics.  co., Ltd",22
+399720,가온칩스,가온칩스,KOSDAQ,KOSDAQ150,False,"가온칩스|GAONCHIPS|GAONCHIPS CO., LTD.",18
+402340,SK스퀘어,SK스퀘어,KOSPI,KOSPI200,False,"SK스퀘어|SK Square|SK Square Co., Ltd.",12
+403870,HPSP,HPSP,KOSDAQ,KOSDAQ150,True,"HPSP|HPSP Co., Ltd.",7
+417200,LS머트리얼즈,LS머트리얼즈,KOSDAQ,KOSDAQ150,False,"LS머트리얼즈|LS Materials|LS Materials Co.,Ltd.",16
+420770,기가비스,기가비스,KOSDAQ,KOSDAQ150,False,"기가비스|GigaVis|GigaVis Co., Ltd.",18
+437730,삼현,삼현,KOSDAQ,KOSDAQ150,False,"삼현|SAMHYUN|SAMHYUN CO.,LTD",39
+443060,HD현대마린솔루션,HD현대마린솔루션,KOSPI,KOSPI200,False,"HD현대마린솔루션|HD Hyundai Marine Solution|HD Hyundai Marine Solution Co., Ltd",20
+445680,큐리옥스바이오시스템즈,큐리옥스바이오시스템즈,KOSDAQ,KOSDAQ150,False,"큐리옥스바이오시스템즈|Curiox Biosystems|Curiox Biosystems Co., Ltd.",29
+450080,에코프로머티,에코프로머티,KOSPI,KOSPI200,False,"에코프로머티|ECOPRO MATERIALS|ECOPRO MATERIALS CO., LTD.",14
+454910,두산로보틱스,두산로보틱스,KOSPI,KOSPI200,False,두산로보틱스|Doosan Robotics|Doosan Robotics Inc.,20
+456040,OCI,OCI,KOSPI,KOSPI200,False,OCI|OCI Company Ltd|OCI Company Ltd.,23
+457190,이수스페셜티케미컬,이수스페셜티케미컬,KOSPI,KOSPI200,False,"이수스페셜티케미컬|ISU SPECIALTY CHEMICAL|ISU SPECIALTY CHEMICAL CO., LTD.",16
+460860,동국제강,동국제강,KOSPI,,True,"동국제강|DONGKUK STEEL MILL|DONGKUK STEEL MILL Co., Ltd.",0
+460930,현대힘스,현대힘스,KOSDAQ,,True,"현대힘스|HYUNDAI HYMS|HYUNDAI HYMS CO., LTD.",0
+462870,시프트업,시프트업,KOSPI,,True,시프트업|SHIFT UP|SHIFT UP Corporation.,0
+466100,클로봇,클로봇,KOSDAQ,KOSDAQ150,False,"클로봇|CLOBOT|CLOBOT Co., Ltd.",17
+475830,오름테라퓨틱,오름테라퓨틱,KOSDAQ,KOSDAQ150,False,"오름테라퓨틱|Orum Therapeutics|Orum Therapeutics, Inc.",12
+483650,달바글로벌,달바글로벌,KOSPI,KOSPI200,False,"달바글로벌|d'Alba Global|d'Alba Global Co., Ltd.",18
