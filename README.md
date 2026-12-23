@@ -142,4 +142,9 @@ SELECT * FROM stock_tag_topk WHERE stock_code = '042700';
 - [OpenDART](https://opendart.fss.or.kr) 기업개황·사업보고서 (금융감독원 전자공시)
 - [KRX 정보데이터시스템](http://data.krx.co.kr) 지수 구성종목
 
-SSAFY 최종 프로젝트의 일부.
+## 라때에서 쓰는 곳
+
+[라때](https://github.com/Laattae)의 종목 마스터다. 알림 감시 종목, 앱의 종목 검색과 별칭, 피드 추천의 사업 태그가 이 데이터에서 나온다.
+
+- [ADR 0028: 종목 마스터를 하나로 둔다](https://github.com/Laattae/.github/blob/main/adr/0028-stock-master-stockstag.md)
+- [ADR 0017: 태그 사전은 사람이 승인한다](https://github.com/Laattae/.github/blob/main/adr/0017-tag-dictionary-as-csv.md)
