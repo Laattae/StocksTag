@@ -167,7 +167,7 @@ python -m src.s14_export_tags                  # data/export/stock_tag.csv
 라때 전체의 종목 목록은 이 레포의 `stock` 테이블이 원천이다(ADR 0028). 앱 종목 검색 · 피드 · 알림 감시 대상이 같은 목록을 쓴다.
 
 - 범위: KOSPI200 + KOSDAQ150(351) + lattae-alert 실시간 감시 종목 중 지수 밖 37 = **388종목**
-- `stock.alert_monitored`: 알림 감시 대상(161). `data/alert_universe.csv`는 `lattae-alert/realtime/data/universe.csv`에서 종목만 뽑은 것이다(테마 행이 여러 개인 종목은 하나로)
+- `stock.alert_monitored`: 알림 감시 대상(162). `data/alert_universe.csv`는 `lattae-alert/realtime/data/universe.csv`에서 종목만 뽑은 것이다(테마 행이 여러 개인 종목은 하나로)
 - 지수 밖 37종목은 기업개황 · alias까지만 있고 **사업 태그는 아직 없다**(`business_tags = 0`). 다음 태깅 때 s03~s05를 그대로 돌리면 함께 채워진다
 - 내보내기: `python -m src.s15_export_stocks` → `data/export/stock.csv`(종목코드, 종목명, 정식명, 시장, 지수, 알림 감시, alias, 사업 태그 수)
 
